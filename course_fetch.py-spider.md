@@ -1,5 +1,7 @@
-crawler/course_fetcher/spiders ta bulunan course_fetch.py sunlari yapiyor:
+crawler/course_fetcher/spider/course_fetch.py does the following:
 
-- http://www.boun.edu.tr/en-US/Content/Academic/Undergraduate_Catalogue url ine giderek burada yazili olan okulun butun bolumlerinin url lerini extract ediyor.
+- extracts the department urls in http://www.boun.edu.tr/en-US/Content/Academic/Undergraduate_Catalogue.
 
-- Bu urller sayesinde her bolumde bulunan dersleri cekecegiz.
+- extracts all the lesson codes and name from the department url that is extracted in the previous step.
+
+- downloads all uploaded pdf's and saves to the syllabi/ folder
